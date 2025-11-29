@@ -1,0 +1,197 @@
+Create a premium, modern, Apple-style developer portfolio website for a Software Engineer named Raavan.
+The website must feel ultra-smooth, futuristic, animated, and minimal.
+Use glossy glass-morphism, high-contrast typography, magnetic cursor, micro-interactions, smooth scroll, and performance-optimized animations.
+
+👤 PERSONAL DETAILS
+
+Name: Raavan
+Role: Software Engineer
+Tech Stack: React, Next.js, TypeScript, Angular, Firebase, WebOS, Tizen OS, OTT Apps
+Experience: 4+ months of hands-on professional experience
+Goal: Move to Germany in 2 years, grow as a full-stack/frontend engineer
+About Summary:
+"A passionate Software Engineer building OTT Web & Smart TV Apps with pixel-perfect UI, smooth animations, and clean TypeScript architecture. Skilled in React, Next.js, Angular, WebOS, and Tizen OS. I love solving real UI challenges, debugging deep platform issues, and building production-grade components like carousels, grids, banners, and adapters."
+
+🎯 WEBSITE STRUCTURE
+1. Hero Section
+
+Full-screen Apple-inspired hero
+
+Smooth 3D tilt animation
+
+Glass card with introduction:
+"Hi, I'm Raavan — I build modern OTT experiences."
+
+Subheading:
+"React • Next.js • Angular • Smart TV Apps • TypeScript"
+
+Subtle particle animation in background
+
+CTA buttons:
+
+View My Work
+
+Download Resume
+
+2. Skills Section
+
+Clean Apple-style grid with soft shadows and hover glow.
+
+Main Skills:
+
+React
+
+Next.js
+
+TypeScript
+
+Angular
+
+Firebase
+
+WebOS & Tizen OS
+
+UI/UX for OTT
+
+Redux Toolkit
+
+SCSS Modules
+
+Component Architecture
+
+API Integration & Adapters
+
+Show icons + micro animations.
+
+3. Featured Projects Section (must be stunning)
+
+Show large cinematic cards with parallax.
+
+Project 1 — Aha OTT Web App (Next.js + TypeScript)
+
+Hero Banner
+
+Dynamic Carousels
+
+Infinite Scroll
+
+AhaAdapter for nested data
+
+Redux Global Store
+
+Config API Integration
+
+Project 2 — Aha Smart TV App (Angular + WebOS + Tizen)
+
+Remote navigation
+
+Shimmer Skeleton
+
+High-performance card carousel
+
+Storefront UI upgrade
+
+Kids/Family profiles
+
+Project 3 — Mini OTT App Template
+
+Angular CLI full setup
+
+Component structure explained
+
+Reusable modules
+
+Each project card should open a detailed modal with images, tech stack, GitHub/demo links.
+
+4. Experience Section
+
+Timeline animation (smooth scroll reveal).
+
+Software Engineer — OTT Platforms
+
+Building OTT Web & Smart TV Apps
+
+Implementing hero carousels, grids, sliders
+
+API mapping, adapters, pagination
+
+UI enhancements for WebOS/Tizen
+
+Debugging production issues
+
+Performance tuning
+
+5. Career Goal Section — Germany Plan
+
+Minimal section showing:
+
+"My next goal: Work in Germany as a Software Engineer in 2 years."
+
+Tech skill roadmap
+
+Growth plan
+
+International readiness
+
+Smooth highlight animation.
+
+6. Contact Section
+
+Modern Apple-like contact panel with glassmorphism.
+
+Email form
+
+Social links (GitHub, LinkedIn)
+
+Download Resume button
+
+7. Footer
+
+Clean black Apple-style footer:
+"Designed & Built by Raavan. Powered by modern web tech."
+
+⚡ DESIGN & MOTION REQUIREMENTS
+
+Apple-level smoothness
+
+GSAP or Framer Motion for transitions
+
+Parallax scroll
+
+Magnetic hover interactions
+
+Curved sections with gradient fog
+
+3D text depth
+
+High performance on all devices
+
+Soft-shadow floating elements
+
+Clean white/black theme with accents
+
+Auto dark mode
+
+📱 RESPONSIVE REQUIREMENTS
+
+Mobile-first
+
+Smart TV + Desktop perfect scaling
+
+Smooth scroll everywhere
+
+Sticky navbar with transparency
+
+🧩 CODE REQUIREMENTS
+
+Next.js or React preferred
+
+TypeScript mandatory
+
+Clean component architecture
+
+Reusable UI elements
+
+Animations optimized
+
+SEO-ready
