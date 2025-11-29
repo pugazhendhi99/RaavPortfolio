@@ -50,7 +50,7 @@ export const Hero = () => {
   const opacity = useTransform(scrollY, [0, 300], [1, 0]);
 
   return (
-    <section className="relative h-screen w-full flex items-center justify-center overflow-hidden perspective-1000">
+    <section className="relative min-h-screen w-full flex items-center justify-center overflow-hidden perspective-1000 pt-20 md:pt-0">
       {/* Background with Parallax */}
       <motion.div 
         style={{ y: y1 }}
@@ -100,28 +100,28 @@ export const Hero = () => {
           animate={{ opacity: 1, y: 0, rotateX: 0 }}
           transition={{ duration: 1, ease: "easeOut" }}
           style={{ perspective: "1000px" }}
-          className="max-w-4xl mx-auto text-center"
+          className="max-w-4xl mx-auto text-center w-full"
         >
-          <TiltCard className="glass-card p-8 md:p-12 rounded-3xl border-white/20 shadow-2xl mb-8 inline-block transform-gpu">
-            <h2 className="text-lg md:text-xl font-medium text-blue-500 mb-4 tracking-wide uppercase">
+          <TiltCard className="glass-card p-6 md:p-12 rounded-3xl border-white/20 shadow-2xl mb-8 inline-block transform-gpu w-full">
+            <h2 className="text-base md:text-xl font-medium text-blue-500 mb-4 tracking-wide uppercase">
               Hi, I'm Raavan
             </h2>
-            <h1 className="text-5xl md:text-7xl lg:text-8xl font-bold tracking-tight mb-6 bg-clip-text text-transparent bg-gradient-to-b from-foreground to-foreground/50">
+            <h1 className="text-4xl sm:text-5xl md:text-7xl lg:text-8xl font-bold tracking-tight mb-6 bg-clip-text text-transparent bg-gradient-to-b from-foreground to-foreground/50 leading-tight sm:leading-tight md:leading-tight">
               I build modern <br /> OTT experiences.
             </h1>
-            <p className="text-xl md:text-2xl text-muted-foreground max-w-2xl mx-auto leading-relaxed">
+            <p className="text-lg md:text-2xl text-muted-foreground max-w-2xl mx-auto leading-relaxed">
               React • Next.js • Angular • Smart TV Apps • TypeScript
             </p>
           </TiltCard>
 
-          <div className="flex flex-col md:flex-row items-center justify-center gap-4 md:gap-6 mt-8">
+          <div className="flex flex-col sm:flex-row items-center justify-center gap-4 md:gap-6 mt-4 md:mt-8 w-full px-4 md:px-0">
             <Magnetic>
-              <button className="px-8 py-4 rounded-full bg-foreground text-background font-medium text-lg hover:opacity-90 transition-opacity shadow-lg shadow-foreground/20">
+              <button className="w-full sm:w-auto px-8 py-4 rounded-full bg-foreground text-background font-medium text-lg hover:opacity-90 transition-opacity shadow-lg shadow-foreground/20">
                 View My Work
               </button>
             </Magnetic>
             <Magnetic>
-              <button className="px-8 py-4 rounded-full glass font-medium text-lg hover:bg-white/80 dark:hover:bg-black/80 transition-colors">
+              <button className="w-full sm:w-auto px-8 py-4 rounded-full glass font-medium text-lg hover:bg-white/80 dark:hover:bg-black/80 transition-colors">
                 Download Resume
               </button>
             </Magnetic>
@@ -132,7 +132,7 @@ export const Hero = () => {
       {/* Scroll Indicator */}
       <motion.div 
         style={{ opacity }}
-        className="absolute bottom-10 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 text-muted-foreground"
+        className="absolute bottom-6 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 text-muted-foreground"
       >
         <span className="text-sm font-medium tracking-widest uppercase text-[10px]">Scroll</span>
         <ArrowDown className="animate-bounce w-4 h-4" />

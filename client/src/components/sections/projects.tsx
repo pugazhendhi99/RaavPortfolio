@@ -47,23 +47,10 @@ const ProjectCard = ({ project, index }: { project: typeof projects[0]; index: n
           transition={{ duration: 0.7, delay: index * 0.1 }}
           className="group relative rounded-3xl overflow-hidden bg-white dark:bg-zinc-900 border border-black/5 dark:border-white/10 shadow-xl cursor-pointer transform transition-transform hover:scale-[1.01]"
         >
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-0 h-full">
-            <div className="p-8 md:p-12 flex flex-col justify-center order-2 lg:order-1 relative z-10">
-              <span className="text-blue-500 font-medium tracking-wider text-sm uppercase mb-4">{project.category}</span>
-              <h3 className="text-3xl md:text-4xl font-bold mb-6 leading-tight group-hover:text-blue-500 transition-colors">{project.title}</h3>
-              <p className="text-muted-foreground text-lg mb-8 leading-relaxed">
-                {project.description}
-              </p>
-              
-              <div className="flex gap-4">
-                <button className="flex items-center gap-2 px-6 py-3 rounded-full bg-foreground text-background font-medium hover:opacity-80 transition-opacity">
-                  View Details <ArrowUpRight size={18} />
-                </button>
-              </div>
-            </div>
-
-            <div className={`order-1 lg:order-2 relative overflow-hidden min-h-[300px] lg:min-h-[500px] bg-gradient-to-br ${project.color}`}>
-              <motion.div
+          <div className="flex flex-col lg:grid lg:grid-cols-2 h-full">
+            <div className="relative h-[250px] lg:h-auto lg:min-h-[500px] order-1 lg:order-2 overflow-hidden bg-gradient-to-br w-full">
+               <div className={`absolute inset-0 bg-gradient-to-br ${project.color}`} />
+               <motion.div
                 whileHover={{ scale: 1.05 }}
                 transition={{ duration: 0.5 }}
                 className="absolute inset-4 md:inset-8 lg:inset-12 rounded-xl overflow-hidden shadow-2xl"
@@ -75,17 +62,31 @@ const ProjectCard = ({ project, index }: { project: typeof projects[0]; index: n
                 />
               </motion.div>
             </div>
+
+            <div className="p-8 md:p-12 flex flex-col justify-center order-2 lg:order-1 relative z-10 h-full">
+              <span className="text-blue-500 font-medium tracking-wider text-sm uppercase mb-4">{project.category}</span>
+              <h3 className="text-2xl md:text-3xl lg:text-4xl font-bold mb-6 leading-tight group-hover:text-blue-500 transition-colors">{project.title}</h3>
+              <p className="text-muted-foreground text-base md:text-lg mb-8 leading-relaxed line-clamp-3 md:line-clamp-none">
+                {project.description}
+              </p>
+              
+              <div className="flex gap-4 mt-auto lg:mt-0">
+                <button className="flex items-center gap-2 px-6 py-3 rounded-full bg-foreground text-background font-medium hover:opacity-80 transition-opacity text-sm md:text-base">
+                  View Details <ArrowUpRight size={18} />
+                </button>
+              </div>
+            </div>
           </div>
         </motion.div>
       </DialogTrigger>
-      <DialogContent className="max-w-4xl bg-background/95 backdrop-blur-xl border-white/10 p-0 overflow-hidden rounded-3xl">
-        <div className="relative h-[300px] w-full overflow-hidden">
+      <DialogContent className="max-w-4xl w-[90vw] bg-background/95 backdrop-blur-xl border-white/10 p-0 overflow-hidden rounded-3xl">
+        <div className="relative h-[200px] md:h-[300px] w-full overflow-hidden">
           <img src={project.image} alt={project.title} className="w-full h-full object-cover" />
           <div className="absolute inset-0 bg-gradient-to-t from-background to-transparent" />
-          <DialogTitle className="absolute bottom-6 left-6 text-3xl font-bold text-foreground">{project.title}</DialogTitle>
+          <DialogTitle className="absolute bottom-6 left-6 text-2xl md:text-3xl font-bold text-foreground">{project.title}</DialogTitle>
         </div>
-        <div className="p-8">
-          <DialogDescription className="text-lg text-muted-foreground mb-6">
+        <div className="p-6 md:p-8 max-h-[60vh] overflow-y-auto">
+          <DialogDescription className="text-base md:text-lg text-muted-foreground mb-6">
             {project.details}
           </DialogDescription>
           
@@ -100,11 +101,11 @@ const ProjectCard = ({ project, index }: { project: typeof projects[0]; index: n
             </div>
           </div>
 
-          <div className="flex gap-4">
-             <a href="#" className="flex items-center gap-2 px-6 py-3 rounded-full bg-blue-600 text-white font-medium hover:bg-blue-700 transition-colors">
+          <div className="flex flex-col sm:flex-row gap-4">
+             <a href="#" className="flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-blue-600 text-white font-medium hover:bg-blue-700 transition-colors">
                 Live Demo <ArrowUpRight size={18} />
              </a>
-             <a href="#" className="flex items-center gap-2 px-6 py-3 rounded-full border border-border hover:bg-secondary transition-colors">
+             <a href="#" className="flex items-center justify-center gap-2 px-6 py-3 rounded-full border border-border hover:bg-secondary transition-colors">
                 View Code <Github size={18} />
              </a>
           </div>
@@ -117,12 +118,12 @@ const ProjectCard = ({ project, index }: { project: typeof projects[0]; index: n
 export const Projects = () => {
   return (
     <section id="projects" className="py-24 md:py-32 container px-6">
-      <div className="mb-20">
-        <h2 className="text-3xl md:text-5xl font-bold mb-6">Featured Work</h2>
-        <p className="text-muted-foreground text-xl">Selected projects from my journey in OTT development.</p>
+      <div className="mb-12 md:mb-20">
+        <h2 className="text-3xl md:text-5xl font-bold mb-4 md:mb-6">Featured Work</h2>
+        <p className="text-muted-foreground text-lg md:text-xl">Selected projects from my journey in OTT development.</p>
       </div>
 
-      <div className="flex flex-col gap-20">
+      <div className="flex flex-col gap-12 md:gap-20">
         {projects.map((project, index) => (
           <ProjectCard key={index} project={project} index={index} />
         ))}
